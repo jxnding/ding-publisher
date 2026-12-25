@@ -1,0 +1,18 @@
+/* Option C: Crisp Swiss / Native macOS Light (airy, monochrome ink + subtle elevation) */
+:root {
+  --bg: #f6f7f9;
+  --panel: #ffffff;
+  --panel-alt: #f8fafc;
+  --ink: #0f172a;
+  --mute: #64748b;
+  --line: #e5e7eb;
+  --line-strong: #cbd5e1;
+  --accent: #111827;
+  --accent-ink: #ffffff;
+  --ok: #059669;
+  --warn: #d97706;
+  --err: #dc2626;
+  --info: #2563eb;
+  --chip: #f1f5f9;
+}
+#side { background: #fbfcfd; border-right-color: #e6e9ef; }

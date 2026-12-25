@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024" role="img" aria-label="Ding Publisher">
+  <defs>
+    <linearGradient id="bellGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#EFE9DC"/>
+      <stop offset="100%" stop-color="#DAD2C2"/>
+    </linearGradient>
+    <linearGradient id="arrowGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#DB352C"/>
+      <stop offset="100%" stop-color="#C2261E"/>
+    </linearGradient>
+  </defs>
+  <!-- Background: Ink Charcoal + 103deg Shijiazhuang Metro diagonal plane -->
+  <rect width="1024" height="1024" fill="#161512"/>
+  <polygon points="630,0 1024,0 1024,1024 394,1024" fill="#211F1A"/>
+  <!-- Vermilion architectural top rule -->
+  <rect x="0" y="0" width="1024" height="26" fill="#C2261E"/>
+  <!-- Geometric Bell -->
+  <rect x="470" y="146" width="84" height="64" rx="32" fill="#EFE9DC"/>
+  <path d="M512 184 C652 184 734 274 734 422 L744 576 C750 634 786 668 822 696 Q834 726 800 736 L224 736 Q190 726 202 696 C238 668 274 634 280 576 L290 422 C290 274 372 184 512 184 Z" fill="url(#bellGrad)"/>
+  <!-- Upward Publish Arrow -->
+  <polygon points="512,314 654,470 562,470 562,652 462,652 462,470 370,470" fill="url(#arrowGrad)"/>
+  <!-- Bell Clapper -->
+  <path d="M428 774 A84 84 0 0 0 596 774 Z" fill="#C2261E"/>
+</svg>

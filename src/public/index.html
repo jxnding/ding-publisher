@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ding Publisher</title>
+<link rel="icon" type="image/svg+xml" href="icon.svg">
+<link rel="stylesheet" href="style.css">
+<script>
+(() => {
+  const t = new URLSearchParams(location.search).get('theme');
+  if (/^[a-z0-9_-]+$/i.test(t || '')) {
+    const l = document.createElement('link');
+    l.rel = 'stylesheet';
+    l.href = 'themes/' + t + '.css';
+    document.head.appendChild(l);
+  }
+})();
+</script>
+</head>
+<body>
+<aside id="side">
+  <div class="side-top">
+    <div class="brand-row">
+      <div class="brand"><img class="brand-icon" src="icon.svg" alt="" width="20" height="20">Ding Publisher</div>
+      <div class="brand-actions">
+        <span id="ep-count" class="ep-count"></span>
+        <button id="side-hide" type="button" class="side-toggle" title="Hide sidebar (⌘\)" aria-label="Hide sidebar">«</button>
+      </div>
+    </div>
+    <input id="search" type="search" placeholder="Find episode…" autocomplete="off">
+    <div class="side-controls">
+      <div id="filter" class="seg" role="tablist" aria-label="Filter episodes">
+        <button type="button" data-filter="unpublished">Unpublished</button>
+        <button type="button" data-filter="all">All</button>
+      </div>
+      <select id="sort" title="Order the episode list">
+        <option value="created">Newest</option>
+        <option value="updated">Updated</option>
+        <option value="folder">Folder</option>
+        <option value="name">A–Z</option>
+      </select>
+    </div>
+  </div>
+  <nav id="episodes"></nav>
+</aside>
+<button id="side-show" type="button" class="side-toggle side-show" title="Show sidebar (⌘\)" aria-label="Show sidebar">»</button>
+<main id="main">
+  <div id="empty">Pick an episode.</div>
+</main>
+<div id="toast"></div>
+<script src="app.js"></script>
+</body>
+</html>

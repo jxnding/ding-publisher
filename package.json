@@ -1,0 +1,20 @@
+{
+  "name": "ding-publisher",
+  "version": "1.0.0",
+  "description": "Local-first multi-platform video publisher for independent creators — TikTok Content Posting API v2 (Direct Post & Drafts), YouTube Data API v3, X API v2, and Bilibili.",
+  "type": "module",
+  "main": "src/server.mjs",
+  "scripts": {
+    "start": "node src/server.mjs",
+    "build:mac": "bash app/build.sh"
+  },
+  "homepage": "https://zxding.com/publisher/",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/jxnding/ding-publisher.git"
+  },
+  "license": "MIT",
+  "engines": {
+    "node": ">=20"
+  }
+}

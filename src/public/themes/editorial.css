@@ -1,0 +1,20 @@
+/* Option A: Warm Editorial Print (matches Warm Paper Editorial aesthetic) */
+:root {
+  --bg: #f3eee4;
+  --panel: #fcfaf5;
+  --panel-alt: #f7f3ea;
+  --ink: #1b1917;
+  --mute: #7c756a;
+  --line: #dfd8ca;
+  --line-strong: #c9bfae;
+  --accent: #c83e2b;
+  --accent-ink: #fcfaf5;
+  --ok: #257a4d;
+  --warn: #b87314;
+  --err: #c43022;
+  --info: #285d9c;
+  --chip: #eae3d5;
+  --serif: Georgia, "Times New Roman", "Songti SC", "STSong", serif;
+}
+#side { background: #ece6d9; border-right-color: #d8d0c0; }
+.brand, .head h1 { font-family: var(--serif); }

@@ -1,0 +1,22 @@
+/* Option B: Studio Dark (DaVinci Resolve / Linear pro post-production aesthetic) */
+:root {
+  --bg: #0d0f13;
+  --panel: #151921;
+  --panel-alt: #10141b;
+  --ink: #edf1f7;
+  --mute: #7e8899;
+  --line: #232936;
+  --line-strong: #323c4e;
+  --accent: #4f86f7;
+  --accent-ink: #ffffff;
+  --ok: #34d399;
+  --warn: #f59e0b;
+  --err: #f87171;
+  --info: #60a5fa;
+  --chip: #1c222d;
+}
+#side { background: #101319; }
+.tabs { background: #11141b; border: 1px solid var(--line); border-radius: 10px; padding: 4px; width: fit-content; }
+.tab { border: 0; background: transparent; color: #8e98aa; border-radius: 7px; }
+.tab:hover { color: #fff; background: #1a202c; }
+.tab.on { background: #232a38; color: #fff; }
