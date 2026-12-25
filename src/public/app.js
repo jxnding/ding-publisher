@@ -1529,7 +1529,10 @@ function renderOverviewTab() {
       action: () => {
         if (uploading.tiktok) return h('button', { class: 'b sm', disabled: '' }, 'Uploading…');
         if (!ep.state?.uploads?.tiktok?.publishId && ttStatus.connected && resolvePlatformAssets('tiktok', ep).video?.exists) {
-          return h('button', { class: 'b sm pri', onclick: uploadTikTok }, `Upload (${ttMode})`);
+          if (ttMode === 'direct') {
+            return h('button', { class: 'b sm pri', onclick: () => { tab = 'tiktok'; store.set('tab', tab); render(); } }, 'Review & Publish →');
+          }
+          return h('button', { class: 'b sm pri', onclick: uploadTikTok }, 'Send Draft (inbox)');
         }
         return null;
       },
